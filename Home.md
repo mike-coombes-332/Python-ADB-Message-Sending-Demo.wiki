@@ -2,6 +2,8 @@ Welcome to the Python-ADB-Message-Sending-Demo wiki!
 
 Anyone controlling a device via ADB, can use python to send the messages and collect the result. In this example I show how to request 2 items from the device, using ADB via USB.
 
+![](https://github.com/mike-coombes-332/Python-ADB-Message-Sending-Demo/blob/main/Screenshot%20from%202023-03-14%2018-44-57.png)
+
 
 **uptime**
 
